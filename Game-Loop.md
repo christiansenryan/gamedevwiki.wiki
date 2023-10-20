@@ -12,5 +12,5 @@ A game loop is a continuous loop that runs an Update() method and a Draw() metho
     }
 
 There are two main types of game loops:
-* Fixed Step - the loop processes equal intervals of game time
-* Variable Step - the loop processes varying intervals of game time
+* [Fixed Step](https://github.com/christiansenryan/gamedevwiki/wiki/Fixed-Step) - the loop processes equal intervals of game time
+* [Variable Step](https://github.com/christiansenryan/gamedevwiki/wiki/Variable -Step) - the loop processes varying intervals of game time
