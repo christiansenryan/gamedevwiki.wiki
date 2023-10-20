@@ -1,0 +1,1 @@
+Framerate, or FPS, is the measure of how many frames are rendered in one second.
