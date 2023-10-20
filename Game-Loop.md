@@ -1,5 +1,3 @@
-# Game Loop
-
 A game loop is a continuous loop that runs an Update() method and a Draw() method.  Below is the simplest example of a game loop:
 
     public void GameLoop
